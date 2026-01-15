@@ -1,0 +1,1 @@
+1. "git add . stages file and prepare them for commit 2. git commit saves changes 3. git init creates a repo" 
